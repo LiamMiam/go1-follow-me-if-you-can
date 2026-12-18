@@ -1,0 +1,43 @@
+# Training runs, checkpoints and exported policies
+logs/
+outputs/
+**/runs/
+**/videos/
+**/recordings/
+**/wandb/
+**/.neptune/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+env_isaaclab/
+
+# Omniverse / Isaac Sim
+**/*.dmp
+**/.thumbs
+_isaac_sim*
+*.usd
+*.usda
+*.usdc
+*.usdz
+
+# Secrets and local config
+.env
+.env.*
+*.key
+*.pem
+.vscode/
+.idea/
+
+# Misc
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
